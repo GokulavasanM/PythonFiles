@@ -1,0 +1,27 @@
+Names=["Gokul","vasan","zoro"]
+NewNames=["loki","thor"]
+# Employee=["101","zoro",True,23.34]
+print(Names)
+# print(Employee)
+Names.append("luffy")
+print(Names)
+Names.extend(NewNames)
+print(Names)
+print(Names[-1])
+print(Names[::-1])
+Names[0]="sanji"
+print(Names)
+Names.insert(0,"Gokul")
+print(Names)
+Names.remove("Gokul")
+print(Names)
+Names.pop( )
+print(Names)
+print(Names.index("luffy"))
+print(Names.count("vasan"))
+Names.sort()
+print(Names)
+Names.reverse()
+print(Names)
+copynames=Names.copy()
+print(copynames)
